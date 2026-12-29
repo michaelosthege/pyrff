@@ -486,3 +486,5 @@ MigrationBackup/
 # Custom ignores
 .vscode/settings.json
 notebooks/Sandbox*.ipynb
+# ignore demo notebook temp files
+notebooks/TS_1D/*
